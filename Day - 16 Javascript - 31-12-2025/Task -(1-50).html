@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Day 16 JS Tasks</title>
+
+<style>
+body{font-family:Arial;padding:20px}
+hr{margin:30px 0}
+
+/* Task 8 */
+.task8{color:blue;font-size:18px}
+
+/* Task 15 */
+.card{width:200px;border:1px solid #000;padding:10px}
+
+/* Task 29 */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.box{background:#ccc;padding:20px}
+
+/* Task 23 */
+.red{color:red}
+.big{font-size:30px}
+
+/* Task 34 */
+.modal{display:none;position:fixed;top:30%;left:40%;background:#fff;padding:20px;border:1px solid #000}
+
+/* Task 24 */
+footer{background:#333;color:#fff;text-align:center;padding:10px}
+</style>
+</head>
+
+<body onload="task25()">
+
+<h1>Day–16 JavaScript Tasks (1–50)</h1>
+
+<hr>
+<h3>Task 1</h3>
+<h2 id="t1">Bhuvaneswari</h2>
+
+<hr>
+<h3>Task 2</h3>
+<button onclick="t2(1)">Button 1</button>
+<button onclick="t2(2)">Button 2</button>
+<p id="t2out"></p>
+
+<hr>
+<h3>Task 3</h3>
+<input id="t3in">
+<button onclick="t3()">Show</button>
+<p id="t3out"></p>
+
+<hr>
+<h3>Task 4</h3>
+<div id="t4"></div>
+
+<hr>
+<h3>Task 5</h3>
+<form id="t5form">
+<input><input>
+<button type="button" onclick="t5()">Reset</button>
+</form>
+
+<hr>
+<h3>Task 6</h3>
+<img id="t6img" src="js.png">
+<br>
+<button onclick="t6img.style.display='block'">Show</button>
+<button onclick="t6img.style.display='none'">Hide</button>
+
+<hr>
+<h3>Task 7</h3>
+<p id="t7">Hello World</p>
+<button onclick="t7.style.fontWeight='bold'">Bold</button>
+
+<hr>
+<h3>Task 8</h3>
+<ul class="task8">
+<li>Apple</li><li>Banana</li><li>Mango</li>
+</ul>
+
+<hr>
+<h3>Task 9</h3>
+<input oninput="t9(this.value)">
+<p id="t9c">0</p>
+
+<hr>
+<h3>Task 10</h3>
+<p id="t10">Hello</p>
+<button onclick="t10.style.display=t10.style.display=='none'?'block':'none'">Toggle</button>
+
+<hr>
+<h3>Task 11</h3>
+<input id="t11">
+
+<hr>
+<h3>Task 12</h3>
+<p id="t12"></p>
+
+<hr>
+<h3>Task 13</h3>
+<input type="checkbox" onchange="t13(this)">
+<button id="t13b" disabled>Submit</button>
+
+<hr>
+<h3>Task 14</h3>
+<p id="t14">Sample Text</p>
+<button onclick="t14.style.fontFamily='Courier New'">Change</button>
+
+<hr>
+<h3>Task 15</h3>
+<div class="card">
+<h4>Card</h4>
+<p>Description</p>
+</div>
+
+<hr>
+<h3>Task 16</h3>
+<form onsubmit="return confirm('Are you sure?')">
+<input><button>Submit</button>
+</form>
+
+<hr>
+<h3>Task 17</h3>
+<input id="t17a" oninput="t17()">
+<input id="t17b">
+
+<hr>
+<h3>Task 18</h3>
+<p id="t18">Hello</p>
+<button onclick="t18.innerText=''">Clear</button>
+
+<hr>
+<h3>Task 19</h3>
+<input id="t19">
+<button onclick="t19o.innerText=t19.value%2==0?'Even':'Odd'">Check</button>
+<p id="t19o"></p>
+
+<hr>
+<h3>Task 20</h3>
+<select onchange="document.body.style.background=this.value">
+<option>white</option>
+<option>yellow</option>
+<option>lightblue</option>
+</select>
+
+<hr>
+<h3>Task 21</h3>
+<input id="t21">
+<button onclick="t21o.innerText=t21.value.length">Length</button>
+<p id="t21o"></p>
+
+<hr>
+<h3>Task 22</h3>
+<button disabled>Submit</button>
+
+<hr>
+<h3>Task 23</h3>
+<p id="t23">Hello</p>
+<button onclick="t23.classList.add('red','big')">Add</button>
+
+<hr>
+<h3>Task 24</h3>
+<footer>© 2025</footer>
+
+<hr>
+<h3>Task 25</h3>
+<p>Page load alert shown</p>
+
+<hr>
+<h3>Task 26</h3>
+<input oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+
+<hr>
+<h3>Task 27</h3>
+<ul>
+<li onclick="this.remove()">One</li>
+<li onclick="this.remove()">Two</li>
+</ul>
+
+<hr>
+<h3>Task 28</h3>
+<input type="password" oninput="t28.innerText=this.value.length<8?'Too short':'OK'">
+<p id="t28"></p>
+
+<hr>
+<h3>Task 29</h3>
+<div class="grid">
+<div class="box">1</div><div class="box">2</div><div class="box">3</div>
+</div>
+
+<hr>
+<h3>Task 30</h3>
+<p class="t30">A</p><p class="t30">B</p>
+<button onclick="document.querySelectorAll('.t30').forEach(e=>e.style.color='red')">Change</button>
+
+<hr>
+<h3>Task 31</h3>
+<input id="t31">
+<button onclick="localStorage.setItem('user',t31.value)">Save</button>
+<p id="t31o"></p>
+
+<hr>
+<h3>Task 32</h3>
+<p>Right click disabled</p>
+
+<hr>
+<h3>Task 33</h3>
+<input oninput="t33.innerText=(this.value.match(/[aeiou]/gi)||[]).length">
+<p id="t33">0</p>
+
+<hr>
+<h3>Task 34</h3>
+<button onclick="t34.style.display='block'">Open</button>
+<div id="t34" class="modal">
+<p>Hello</p>
+<button onclick="t34.style.display='none'">Close</button>
+</div>
+
+<hr>
+<h3>Task 35</h3>
+<input id="t35">
+<button onclick="t35o.innerText=t35.value.split(',').sort((a,b)=>a-b)">Sort</button>
+<p id="t35o"></p>
+
+<hr>
+<h3>Task 36</h3>
+<select onchange="t36.src=this.value">
+<option value="https://via.placeholder.com/100">Img1</option>
+<option value="https://via.placeholder.com/150">Img2</option>
+</select>
+<img id="t36">
+
+<hr>
+<h3>Task 37</h3>
+<ul>
+<li onclick="this.style.background='yellow'">Home</li>
+<li onclick="this.style.background='yellow'">About</li>
+</ul>
+
+<hr>
+<h3>Task 38</h3>
+<input id="t38a">
+<input id="t38b" oninput="t38o.innerText=t38a.value==t38b.value?'Match':'No Match'">
+<p id="t38o"></p>
+
+<hr>
+<h3>Task 39</h3>
+<input oninput="t39.innerText=this.value.length>5?'Too long':''">
+<p id="t39"></p>
+
+<hr>
+<h3>Task 40</h3>
+<button onclick="t40.scrollIntoView()">Go</button>
+<div style="height:300px"></div>
+<div id="t40">Target</div>
+
+<hr>
+<h3>Task 41</h3>
+<form onsubmit="event.preventDefault();console.log(this.a.value,this.b.value)">
+<input name="a"><input name="b"><button>Submit</button>
+</form>
+
+<hr>
+<h3>Task 42</h3>
+<p id="t42">ON</p>
+<button onclick="t42.innerText=t42.innerText=='ON'?'OFF':'ON'">Toggle</button>
+
+<hr>
+<h3>Task 43</h3>
+<h4 onclick="t43.hidden=!t43.hidden">Question?</h4>
+<p id="t43">Answer</p>
+
+<hr>
+<h3>Task 44</h3>
+<p oncopy="alert('Copied!')">Copy me</p>
+
+<hr>
+<h3>Task 45</h3>
+<input oninput="this.value=this.value.toUpperCase()">
+
+<hr>
+<h3>Task 46</h3>
+<textarea oninput="t46.innerText=this.value.trim()?this.value.trim().split(/\s+/).length:0"></textarea>
+<p id="t46">0</p>
+
+<hr>
+<h3>Task 47</h3>
+<input><input>
+<button onclick="document.querySelectorAll('input').forEach(i=>i.disabled=true)">Disable</button>
+
+<hr>
+<h3>Task 48</h3>
+<header>Header</header>
+<section>Content</section>
+<footer>Footer</footer>
+
+<hr>
+<h3>Task 49</h3>
+<form onsubmit="event.preventDefault();t49.innerText='Success'">
+<input><button>Submit</button>
+</form>
+<p id="t49"></p>
+
+<hr>
+<h3>Task 50</h3>
+<button onclick="document.title='New Title'">Change Title</button>
+
+<script>
+document.oncontextmenu=()=>false;
+t1.onclick=()=>t1.style.color='red';
+function t2(n){t2out.innerText='Button '+n+' clicked'}
+function t3(){t3out.innerText=t3in.value}
+t4.style.cssText="width:200px;height:100px;background:lightgray";
+t4.onmouseenter=()=>t4.style.background='orange';
+function t5(){t5form.reset()}
+function t9(v){t9c.innerText=v.length}
+function t13(c){t13b.disabled=!c.checked}
+function t17(){t17b.value=t17a.value}
+function task25(){
+ alert('Page Loaded');
+ let d=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+ t12.innerText=d[new Date().getDay()];
+ t31o.innerText=localStorage.getItem("user")||"";
+}
+</script>
+
+</body>
+</html>
+
